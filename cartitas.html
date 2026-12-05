@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f6efe4" />
+  <meta name="description" content="Tres cartitas para Amor, escritas desde lejos y con todo mi corazón." />
+  <title>Cartitas para Amor · Para ti, en tus 20</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body class="subpage">
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div><div class="paper-grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="index.html#inicio" aria-label="Inicio">un álbum para ti <span>♡</span></a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html#nosotros">amor</a><a href="index.html#recuerdos">nuestro comienzo</a><a href="galeria.html">fotos <span class="nav-heart">♡</span></a><a href="cartitas.html">cartitas</a><a href="deseos.html">sueños</a>
+    </nav>
+    <a class="top-note" href="cartitas.html">te amo, amor <span>♥</span></a>
+  </header>
+  <main>
+    <section class="subpage-heading section-wrap"><a class="back-link" href="index.html#mas">← volver a tu rinconcito</a><p class="eyebrow">cositas que te digo con todo mi amor</p><h1>Amor, te escribí<br><em>porque te adoro.</em></h1><p>Escoge una cartita, mi corazón. Ábrela cuando quieras un besito, un “te amo” o un abrazo de esos que todavía te debo.</p></section>
+    <section class="letter-section" id="carta">
+      <div class="letter-card reveal" id="letterCard">
+        <div class="letter-flower" aria-hidden="true">✿</div>
+        <p class="eyebrow">tres notitas para mi amor</p>
+        <h2>Abre la que quieras, <em>mi corazón.</em></h2>
+        <div class="letter-tabs" role="tablist" aria-label="Cartitas para Amor">
+          <button class="letter-tab active" type="button" role="tab" aria-selected="true" data-note="0">Lo que me encanta</button>
+          <button class="letter-tab" type="button" role="tab" aria-selected="false" data-note="1">Tus veinte</button>
+          <button class="letter-tab" type="button" role="tab" aria-selected="false" data-note="2">Cuando me extrañes</button>
+        </div>
+        <article class="letter-note" id="letterNote" role="tabpanel" aria-live="polite">
+          <p class="note-label">01 · las cosas que me enamoran</p>
+          <p class="letter-copy">Amor, ojalá pudieras verte un ratito con mis ojos. Te veo y pienso: qué suerte la mía de tenerte en mi vida. Así de fácil, así de mucho te amo.</p>
+          <p class="letter-sign">Te amo mucho. <span>♡</span></p>
+        </article>
+        <div class="letter-footer">desde el 8 de agosto · con amor, aunque sea desde lejos</div>
+      </div>
+    </section>
+  </main>
+  <aside class="song-context section-wrap" aria-label="Canción para esta sección"></aside>
+  <footer class="footer"><span>hecho a mano, pensando en ti</span><a href="index.html#inicio">volver al inicio <b>♡</b></a></footer>
+  <aside class="music-player" aria-label="Música para Amor">
+    <audio class="love-song" preload="metadata" loop></audio>
+    <button class="music-toggle" type="button" aria-label="Reproducir música" aria-pressed="false"><span class="music-icon" aria-hidden="true">▶</span></button>
+    <div class="music-meta"><span>nuestra canción que nos une ♡</span><strong class="music-title">Dark Red</strong><small class="music-artist">Steve Lacy</small></div>
+    <label class="volume-control"><span class="sr-only">Volumen</span><span aria-hidden="true">♪</span><input class="music-volume" type="range" min="0" max="1" step="0.05" value="0.24" aria-label="Volumen de la música"></label>
+    <label class="song-picker-label"><span class="sr-only">Elegir canción</span><select class="music-picker" aria-label="Elegir canción"><option value="dark_red">Dark Red</option><option value="ari_moonlight">Moonlight</option><option value="ari_pov">pov</option><option value="ari_imperfect">imperfect for you</option><option value="pp_attracted">Attracted to You</option><option value="pp_complete">Feel Complete</option><option value="pp_nice">Nice to Meet You</option></select></label>
+    <span class="music-status" aria-live="polite">toca para escuchar ♡</span>
+  </aside>
+</body>
+</html>

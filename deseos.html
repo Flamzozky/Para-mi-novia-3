@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f6efe4" />
+  <meta name="description" content="Unas palabras sobre la ilusión de conocerse en persona algún día." />
+  <title>Un sueño para los dos · Para ti, en tus 20</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body class="subpage">
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div><div class="paper-grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="index.html#inicio" aria-label="Inicio">un álbum para ti <span>♡</span></a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html#nosotros">amor</a><a href="index.html#recuerdos">nuestro comienzo</a><a href="galeria.html">fotos <span class="nav-heart">♡</span></a><a href="cartitas.html">cartitas</a><a href="deseos.html">sueños</a>
+    </nav>
+    <a class="top-note" href="cartitas.html">te amo, amor <span>♥</span></a>
+  </header>
+  <main>
+    <section class="subpage-heading section-wrap"><a class="back-link" href="index.html#mas">← volver a tu rinconcito</a><p class="eyebrow">el sueño más bonito, amor</p><h1>Amor, sueño con<br><em>poder abrazarte.</em></h1><p>No sé cuándo será, amor, y no quiero ponerle fecha. Solo sé que me muero de ganas de conocerte en persona, abrazarte fuerte y guardar nuestra primera fotito juntos.</p></section>
+    <section class="wish-page section-wrap">
+      <div class="wish-intro reveal"><span class="wish-orbit" aria-hidden="true">♡</span><p class="eyebrow">algún día, cuando llegue</p><h2>Un abrazo que ya<br><em>tengo guardado.</em></h2><p>Por ahora nos tocan pantallas y kilómetros, amor. Pero algún día quiero saludarte en persona, escuchar tu voz cerquita y darte ese abrazo que te debo. Sin afán; con que llegue, ya me hace ilusión.</p></div>
+      <div class="wish-cards">
+        <article class="wish-card reveal"><span>01</span><h3>Mirarte y decirte</h3><p>Que me alegra muchísimo que existas, sin que una pantalla nos separe por un ratito.</p><b>sin prisa, cuando se pueda ♡</b></article>
+        <article class="wish-card reveal"><span>02</span><h3>Un plan sencillo</h3><p>Compartir un día normal contigo y que se vuelva especial solo porque estás ahí.</p><b>el lugar no importa tanto ♡</b></article>
+        <article class="wish-card reveal"><span>03</span><h3>La primera foto juntos</h3><p>Una foto de verdad, en el mismo lugar. Todavía no existe, pero me hace ilusión pensar en ese recuerdo.</p><b>algún día la guardaremos ♡</b></article>
+      </div>
+      <div class="reason-box reveal"><p class="eyebrow">veinte razones, amor</p><p id="reasonText" class="reason-text" aria-live="polite">Toca el botón, amor. Te voy soltando mis razones de a una, aunque la verdad tengo muchas más de veinte.</p><button class="button button-dark" type="button" id="reasonButton">dime una razón <span>♡</span></button><p class="reason-count" id="reasonCount">20 razones para celebrar tus 20</p></div>
+    </section>
+  </main>
+  <aside class="song-context section-wrap" aria-label="Canción para esta sección"></aside>
+  <footer class="footer"><span>hecho a mano, pensando en ti</span><a href="index.html#inicio">volver al inicio <b>♡</b></a></footer>
+  <aside class="music-player" aria-label="Música para Amor">
+    <audio class="love-song" preload="metadata" loop></audio>
+    <button class="music-toggle" type="button" aria-label="Reproducir música" aria-pressed="false"><span class="music-icon" aria-hidden="true">▶</span></button>
+    <div class="music-meta"><span>nuestra canción que nos une ♡</span><strong class="music-title">Dark Red</strong><small class="music-artist">Steve Lacy</small></div>
+    <label class="volume-control"><span class="sr-only">Volumen</span><span aria-hidden="true">♪</span><input class="music-volume" type="range" min="0" max="1" step="0.05" value="0.24" aria-label="Volumen de la música"></label>
+    <label class="song-picker-label"><span class="sr-only">Elegir canción</span><select class="music-picker" aria-label="Elegir canción"><option value="dark_red">Dark Red</option><option value="ari_moonlight">Moonlight</option><option value="ari_pov">pov</option><option value="ari_imperfect">imperfect for you</option><option value="pp_attracted">Attracted to You</option><option value="pp_complete">Feel Complete</option><option value="pp_nice">Nice to Meet You</option></select></label>
+    <span class="music-status" aria-live="polite">toca para escuchar ♡</span>
+  </aside>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f6efe4" />
+  <meta name="description" content="Amor, ocho fotitos tuyas y algunas cosas que quiero decirte." />
+  <title>Ocho fotos para Amor · Para ti, en tus 20</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body class="subpage favorites-page">
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div><div class="paper-grain" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="wordmark" href="index.html#inicio" aria-label="Inicio">un álbum para ti <span>♡</span></a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html#nosotros">amor</a><a href="index.html#recuerdos">nuestro comienzo</a><a href="galeria.html">fotos <span class="nav-heart">♡</span></a><a href="cartitas.html">cartitas</a><a href="deseos.html">sueños</a>
+    </nav>
+    <a class="top-note" href="cartitas.html">te amo, amor <span>♥</span></a>
+  </header>
+  <main>
+    <section class="subpage-heading section-wrap"><a class="back-link" href="index.html#mas">← volver a tu rinconcito</a><p class="eyebrow">ocho fotitos de mi corazón, Amor</p><h1>Amor, sales tan linda<br><em>que me enamoras más.</em></h1><p>Pasa de una en una, amor. No sé cómo escoger una sola favorita: en todas sales hermosa y en todas me acuerdo de lo mucho que te adoro.</p></section>
+    <section class="favorites-showcase section-wrap">
+      <div class="favorite-frame reveal" id="favoriteFrame">
+        <figure class="favorite-slide" data-favorite="0" >
+          <img src="assets/fotos/IMG-20250817-WA0009.jpg" alt="Amor · 17 ago 2025" fetchpriority=high>
+          <figcaption><span>17 ago 2025</span><p>Amor, no sé cómo haces, pero con esta fotito ya me alegraste el día.</p></figcaption>
+        </figure>
+        <figure class="favorite-slide" data-favorite="1" hidden>
+          <img src="assets/fotos/IMG-20250819-WA0035 (1).jpg" alt="Amor · 19 ago 2025" loading=lazy>
+          <figcaption><span>19 ago 2025</span><p>Esos ojitos tuyos, amor… sí, me tienes bien enamorado.</p></figcaption>
+        </figure>
+        <figure class="favorite-slide" data-favorite="2" hidden>
+          <img src="assets/fotos/IMG-20250922-WA0003.jpg" alt="Amor · 22 sep 2025" loading=lazy>
+          <figcaption><span>22 sep 2025</span><p>Hasta con carita seria te ves preciosa, mi amor.</p></figcaption>
+        </figure>
+        <figure class="favorite-slide" data-favorite="3" hidden>
+          <img src="assets/fotos/IMG-20251019-WA0055 (1).jpg" alt="Amor · 19 oct 2025" loading=lazy>
+          <figcaption><span>19 oct 2025</span><p>Esta fotito de ladito me encanta, amor. Qué linda eres.</p></figcaption>
+        </figure>
+        <figure class="favorite-slide" data-favorite="4" hidden>
+          <img src="assets/fotos/IMG-20260413-WA0005.jpg" alt="Amor · 13 abr 2026" loading=lazy>
+          <figcaption><span>13 abr 2026</span><p>Ese gesto tuyo me da mucha ternura, amor.</p></figcaption>
+        </figure>
+        <figure class="favorite-slide" data-favorite="5" hidden>
+          <img src="assets/fotos/IMG-20260416-WA0001.jpg" alt="Amor · 16 abr 2026" loading=lazy>
+          <figcaption><span>16 abr 2026</span><p>Amor, hasta las selfies de ladito te quedan hermosas.</p></figcaption>
+        </figure>
+        <figure class="favorite-slide" data-favorite="6" hidden>
+          <img src="assets/fotos/IMG-20260418-WA0003.jpg" alt="Amor · 18 abr 2026" loading=lazy>
+          <figcaption><span>18 abr 2026</span><p>Tu sonrisa y ese pelito tan bonito… me encantas, amor.</p></figcaption>
+        </figure>
+        <figure class="favorite-slide" data-favorite="7" hidden>
+          <img src="assets/fotos/IMG-20260515-WA0056.jpg" alt="Amor · 15 may 2026" loading=lazy>
+          <figcaption><span>15 may 2026</span><p>Te veo y me dan ganas de mandarte mil besitos por pantalla, amor.</p></figcaption>
+        </figure>
+      </div>
+      <div class="favorite-controls reveal">
+        <button class="gallery-arrow" type="button" id="favoritePrev" aria-label="Foto anterior">←</button>
+        <span class="gallery-page" id="favoritePage" aria-live="polite">1 / 8</span>
+        <button class="gallery-arrow" type="button" id="favoriteNext" aria-label="Foto siguiente">→</button>
+      </div>
+      <button class="love-burst" type="button">te mando un beso, amor <span>♡</span></button>
+      <p class="favorite-aside">Si esta página tuviera espacio infinito, igual llenaría cada rincón con tus fotos. <span>— te amo, amor</span></p>
+    </section>
+    <section class="favorite-invite section-wrap"><div class="chapter-card reveal"><span class="chapter-icon">▧</span><span class="chapter-kicker">si quieres verlas todas</span><h2>Tu álbum completo</h2><p>Las 21 fotitos, ordenadas por fecha y en grupos pequeños.</p><a class="chapter-link" href="galeria.html">abrir el álbum completo <b>♡</b></a></div></section>
+  </main>
+  <aside class="song-context section-wrap" aria-label="Canción para esta sección"></aside>
+  <footer class="footer"><span>hecho a mano para ti, amor</span><a href="index.html#inicio">volver al inicio <b>♡</b></a></footer>
+  <aside class="music-player" aria-label="Música para Amor">
+    <audio class="love-song" preload="metadata" loop></audio>
+    <button class="music-toggle" type="button" aria-label="Reproducir música" aria-pressed="false"><span class="music-icon" aria-hidden="true">▶</span></button>
+    <div class="music-meta"><span>nuestra canción que nos une ♡</span><strong class="music-title">Dark Red</strong><small class="music-artist">Steve Lacy</small></div>
+    <label class="volume-control"><span class="sr-only">Volumen</span><span aria-hidden="true">♪</span><input class="music-volume" type="range" min="0" max="1" step="0.05" value="0.24" aria-label="Volumen de la música"></label>
+    <label class="song-picker-label"><span class="sr-only">Elegir canción</span><select class="music-picker" aria-label="Elegir canción"><option value="dark_red">Dark Red</option><option value="ari_moonlight">Moonlight</option><option value="ari_pov">pov</option><option value="ari_imperfect">imperfect for you</option><option value="pp_attracted">Attracted to You</option><option value="pp_complete">Feel Complete</option><option value="pp_nice">Nice to Meet You</option></select></label>
+    <span class="music-status" aria-live="polite">toca para escuchar ♡</span>
+  </aside>
+</body>
+</html>
